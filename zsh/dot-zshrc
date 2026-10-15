@@ -21,6 +21,7 @@ export CLICOLOR=1
 fpath=(
   "$HOME/Library/Application Support/ScalaCli/completions/zsh"
   ~/.zsh/completion
+  "$HOME/.docker/completions"
   $fpath
 )
 
@@ -121,7 +122,6 @@ path=(
   ${HOMEBREW_PREFIX}/bin
   ${HOMEBREW_PREFIX}/sbin
   $HOME/google-cloud-sdk/bin
-  $HOME/.orbstack/bin
   "$HOME/Library/Application Support/Coursier/bin"
   $path
   )
