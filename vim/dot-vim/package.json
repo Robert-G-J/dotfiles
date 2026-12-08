@@ -1,0 +1,8 @@
+{
+  "name": "vim-lsp-servers",
+  "private": true,
+  "dependencies": {
+    "graphql": "^16.0.0",
+    "graphql-language-service-server": "^2.14.10"
+  }
+}

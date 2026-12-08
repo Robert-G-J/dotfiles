@@ -2,6 +2,7 @@
 vim/dot-vim/plugged/
 vim/dot-vim/autoload/
 vim/dot-vim/.netrwhist
+vim/dot-vim/node_modules/
 
 # Zsh plugins (cloned by bootstrap.sh, not tracked)
 zsh/dot-zsh/plugins/

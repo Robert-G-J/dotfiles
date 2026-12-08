@@ -86,6 +86,9 @@ if command -v vim &>/dev/null; then
   vim +PlugInstall +qall 2>/dev/null
   echo "    OK"
 fi
+if command -v npm &>/dev/null; then
+  npm install --prefix "$HOME/.vim" --no-audit --no-fund
+fi
 
 # Post-install checklist
 echo ""
