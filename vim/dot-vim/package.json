@@ -3,6 +3,6 @@
   "private": true,
   "dependencies": {
     "graphql": "^16.0.0",
-    "graphql-language-service-server": "^2.14.10"
+    "graphql-language-service-server": "^4.1.0"
   }
 }
